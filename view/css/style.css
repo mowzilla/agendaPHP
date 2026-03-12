@@ -1,0 +1,20 @@
+.formCadastrarPessoa{
+    width: fit-content;
+    display: flex;
+    align-items: space-between;
+    
+}
+
+.formCadastrarPessoa, label{
+    justify-content: center;
+
+
+}
+
+#cadastrarInput{
+    justify-content: space-between;
+}
+
+.btnVoltar{
+    justify-items: end;
+}
